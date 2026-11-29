@@ -3,12 +3,23 @@
 다 마신 와인을 남겨두는 **개인 기록**. 요리용 와인·인벤토리와는 **별개**.
 (요리에 쓰는 와인은 `data/ingredients.json` → "와인" 항목.)
 
-> 최신이 위로. 시음 자리(날짜)별로 묶음. 총 **165종**(날짜 확인 161 + 미분류 4) · **2025-12-18 ~ 2026-11-26**.
+> 최신이 위로. 시음 자리(날짜)별로 묶음. 총 **169종**(날짜 확인 165 + 미분류 4) · **2025-12-18 ~ 2026-11-28**.
 > 정리 가정: ① 인스타 태그 `#YYMMDD` → 날짜 (단 `#250528`은 년도 오기 → **2026**-05-28) ② "GRIFIO"→Pinot **Grigio** ③ 2025-12-18 'Elivette 2017' 중복 1개로 합침 ④ 종류·품종·지역은 라벨 기준 추정.
 
 > **평점(2026-07-17 웹 조사)**: 사이트 직접열람이 막혀(403) **웹검색 스니펫 기반**이라 오차 가능. **Vivino**=커뮤니티 별점/5 (대개 빈티지 통합). **평론가**=해당 빈티지 100점 — JS=James Suckling, WS=Wine Spectator, WA=Wine Advocate(Parker), DEC=Decanter, VIN=Vinous, JD=Jeb Dunnuck, WE=Wine Enthusiast, WineIndep=The Wine Independent, N.MacLean=Natalie MacLean, IWC=International Wine Challenge, 종합=wine-searcher 평균. **`†`=단일출처·재확인 권장**, **`—`=못 찾음/미조사**.
 
 ---
+
+## 2026-11-28
+> 화이트 3 + 레드 1 — 샤블리 → 모젤 리슬링 → 푸이 퓌세 → 진판델 순으로 마심(가벼운 것 → 무거운 것)
+> 메모 앞부분은 사용자가 적어준 순서별 설명 요약. 평점(2026-11-29 웹 조사)
+
+| 와인 | 종류 | 품종·지역 | Vivino | 평론가 점수(출처) | 메모 |
+|---|---|---|---|---|---|
+| Domaine Séguinot & Filles Chablis 2024 | 화이트 | 샤르도네 · 샤블리(부르고뉴, 프랑스) | — | — | ① 첫 잔 — 가장 가볍고 산미가 곧게 뻗는 스타일. 생산자 정식명 Domaine Daniel Séguinot & Filles. 2024 점수 못 찾음(비슷한 이름의 *Séguinot-Bordet*는 다른 도멘이라 그쪽 점수는 안 씀). 로그의 샤블리는 Domaine Michaut Frères 2021·Kirkland 2023에 이어 세 번째 |
+| Immich-Batterieberg Enkircher Ellergrub Riesling 2022 | 화이트 | 리슬링 · 엔키르히 엘러그루브(모젤, 독일) | — | **WA 95** † · Falstaff 93 | ② 복합적인 미네랄리티와 생생한 산도로 입안을 환기. 엘러그루브는 엔키르히 마을의 가파른 청색 점판암 비탈 밭 — WA 노트도 '부서진 청색 점판암에서 오는 향'을 짚음. Falstaff엔 trocken(드라이) 표기. WA 95는 소매점(Wine.com) 인용이라 †. 로그의 모젤 리슬링은 Dr. Heidemanns-Bergweiler 2병·Hofgut Falkenstein(자르)에 이어 네 번째이자 **최고점** |
+| Louis Jadot Pouilly-Fuissé 2023 | 화이트 | 샤르도네 · 푸이 퓌세(마코네, 부르고뉴, 프랑스) | — | WE 93 † · IWC 93 · WS 90 † · DEC 90 | ③ 화이트 중 바디감·유질감(입안에서 기름지게 감기는 느낌)이 가장 풍부해 화이트 마지막. 🔁 **같은 와인 2024 빈티지를 2026-10-17에 마심** — 빈티지 비교 가능. DEC 90은 DWWA 2025 은상, WE·WS는 소매점 표기 |
+| Trader Joe's Grower's Reserve Zinfandel 2024 | 레드 | 진판델 · 파소 로블레스(캘리포니아) | — | — | ④ 마무리 — 과실미 풍부한 레드. 트레이더 조 PB(생산 와이너리 비공개). ⚠️ **산지는 Delectable의 2024 표기(Paso Robles) 기준** — 사용자가 산지를 안 적었으니 라벨 뒷면 확인 권장. 예전 빈티지도 파소 로블레스·센트럴 코스트 표기. 로그 두 번째 진판델(첫 병은 Bedrock Heritage 필드블렌드) |
 
 ## 2026-11-26
 > 레드 2 — 코스트코 PB 샤토뇌프 뒤 파프 + 나파 컬트급 카베르네
