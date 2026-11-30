@@ -362,6 +362,17 @@
    ]
   },
   {
+   "id": "charentes",
+   "name": "코냑(샤랑트)",
+   "country": "프랑스",
+   "lat": 45.65,
+   "lon": -0.33,
+   "keys": [
+    "코냑",
+    "샤랑트"
+   ]
+  },
+  {
    "id": "centre_loire",
    "name": "상세르·푸이퓌메",
    "country": "프랑스",
