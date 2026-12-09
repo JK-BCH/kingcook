@@ -518,6 +518,16 @@
    "label": "r"
   },
   {
+   "id": "umbria",
+   "name": "움브리아",
+   "country": "이탈리아",
+   "lat": 42.95,
+   "lon": 12.45,
+   "keys": [
+    "움브리아"
+   ]
+  },
+  {
    "id": "marche",
    "name": "마르케",
    "country": "이탈리아",
