@@ -3,12 +3,27 @@
 다 마신 와인을 남겨두는 **개인 기록**. 요리용 와인·인벤토리와는 **별개**.
 (요리에 쓰는 와인은 `data/ingredients.json` → "와인" 항목.)
 
-> 최신이 위로. 시음 자리(날짜)별로 묶음. 총 **180종**(날짜 확인 176 + 미분류 4) · **2025-12-18 ~ 2026-12-09**.
+> 최신이 위로. 시음 자리(날짜)별로 묶음. 총 **187종**(날짜 확인 183 + 미분류 4) · **2025-12-18 ~ 2026-12-14**.
 > 정리 가정: ① 인스타 태그 `#YYMMDD` → 날짜 (단 `#250528`은 년도 오기 → **2026**-05-28) ② "GRIFIO"→Pinot **Grigio** ③ 2025-12-18 'Elivette 2017' 중복 1개로 합침 ④ 종류·품종·지역은 라벨 기준 추정.
 
 > **평점(2026-07-17 웹 조사)**: 사이트 직접열람이 막혀(403) **웹검색 스니펫 기반**이라 오차 가능. **Vivino**=커뮤니티 별점/5 (대개 빈티지 통합). **평론가**=해당 빈티지 100점 — JS=James Suckling, WS=Wine Spectator, WA=Wine Advocate(Parker), DEC=Decanter, VIN=Vinous, JD=Jeb Dunnuck, WE=Wine Enthusiast, WineIndep=The Wine Independent, N.MacLean=Natalie MacLean, IWC=International Wine Challenge, 종합=wine-searcher 평균. **`†`=단일출처·재확인 권장**, **`—`=못 찾음/미조사**.
 
 ---
+
+## 2026-12-14
+> 레드 5 + 화이트 2 — 나파 카베르네 2(MOWE·Edict) · 부르고뉴 피노 1 · 러시안 리버 샤르도네 1 · 마가렛 리버 리슬링 1 · 아르헨티나 말벡 2
+> 와인명·빈티지는 사용자가 적어 준 그대로. **마신 순서는 안 적혀 있어 위 나열은 산지별 묶음일 뿐**(실제 서빙 순서 아님)
+> 평점(2026-12-15 웹 조사): Convene만 레포 내 WS 공식 목록으로 확정, 나머지는 대부분 소매점·생산자 자료 인용이라 †
+
+| 와인 | 종류 | 품종·지역 | Vivino | 평론가 점수(출처) | 메모 |
+|---|---|---|---|---|---|
+| MOWE Napa Valley Estate Cabernet Sauvignon 2024 | 레드 | 카베르네 소비뇽 · 세인트헬레나, 나파밸리(캘리포니아) | — | 97 † | ⭐ **로그에서 가장 작은 생산자** — 밭이 **딱 1에이커**, 1990년 **David Abreu**가 심었고 오랫동안 **Spottswoode**에 포도를 팔던 구획이다. 연간 **약 200케이스**(카베르네). 와인메이커 **Matt Sands**, 양조는 세인트헬레나의 **Lithology** 와이너리에서. 2024년 10월 공식 출시, 출시가 **$175**(포럼 기준). 로그 두 번째 세인트헬레나(첫째는 Edge Hill Mixed Blacks 2018). ⚠️ **2024 빈티지 전용 평론가 원문은 못 찾음** — 97은 wine-searcher의 집계 표기(소매 $429)라 평론가·빈티지 미상이라 † |
+| Edict Reserve Napa Valley Cabernet Sauvignon 2022 | 레드 | 카베르네 소비뇽(한 소매점 표기 러더퍼드 100%) · 나파밸리(캘리포니아) | — | JS 92 † | 와이너리 표기가 **$100**. 생산자 노트는 블랙베리·다크체리에 흑연 기운, 오크 스파이스와 에스프레소·다크초콜릿 여운. ⚠️ 일부 소매점의 **WS 97은 이 와인이 아니라 빈티지 점수로 보여 채택 안 함**. CellarTracker의 93은 같은 생산자 **다른 큐베(Collinetta)**라 별개 |
+| Domaine de la Vougeraie Nuits-Saint-Georges Premier Cru Les Damodes 2016 | 레드 | 피노 누아 · 뉘 생조르주 프리미에 크뤼 '레 다모드'(코트 드 뉘, 부르고뉴, 프랑스) | — | WA 91-93 † · WS 92 † · 종합 92 † | ⭐ **로그 첫 뉘 생조르주 프리미에 크뤼** — 기존 뉘 생조르주는 Michel Gros 2022로 **빌라주급**이었다. 이날 유일한 **10년차** 숙성 와인. 레 다모드는 뉘 생조르주 북쪽 끝, **본 로마네와 맞닿은** 1er Cru 구획. ⚠️ WA 91-93은 **배럴 시음 범위**(Neal Martin, 2017-12)라 병입 후 점수가 아님. 생산자(Boisset) 보도자료의 WS 93(2026-02)은 **어느 빈티지인지 명시가 없어** 안 씀. Stephen Tanzer는 "향신료감·탄닌이 강해 시간이 더 필요"라 평 |
+| Convene by Dan Kosta Russian River Valley Chardonnay 2023 | 화이트 | 샤르도네 · 러시안 리버 밸리(소노마, 캘리포니아) | — | **WS 92**(2026 Top100 #67) | ⭐ **Wine Spectator 2026 Top 100 중 67위** — 이 레포의 `ws-top100-2026.md`와 **와인·빈티지가 정확히 일치**해서 그 파일의 '내 기록'란을 🍷로 갱신했다. 로그에서 **WS Top 100 완전일치는 손에 꼽는 사례**. WS 기재 출시가 **$56**. **Dan Kosta**는 Kosta Browne 공동창업자로, Convene은 그가 따로 낸 레이블. 점수 출처가 공식 목록이라 이 자리에서 **유일하게 † 없는 기록** |
+| Leeuwin Estate Art Series Margaret River Riesling 2025 | 화이트 | 리슬링 · 마가렛 리버(서호주) | — | Halliday 93 †(J.Faulkner) · N.Ryan 93 † · R.Jordan 93 † · JS 92 † · WineFront 92 †(G.Walsh) | ⭐ **로그 첫 호주 리슬링** — 기존 리슬링 6병은 전부 독일(모젤·자르)·오스트리아·워싱턴이었다. 로그 두 번째 마가렛 리버(첫째는 Xanadu 2023). **2025 빈티지로 로그 최연소급**. Art Series는 라벨에 호주 현대미술 작품을 쓰는 상위 라인으로, 같은 라인의 **샤르도네가 세계적으로 더 유명**하다. ⚠️ 점수가 전부 생산자 자료·소매점 인용이라 모두 †. Saratoga의 WA 94, Flatiron의 Parker 93·Galloni 88은 **표기와 노트가 서로 안 맞아** 채택 안 함 |
+| Catena Zapata Malbec Argentino 2022 | 레드 | 말벡 · 멘도사(아르헨티나) | — | **JS 98** · WE 94 † · TA 94 † · WA 93 † · VIN 93 † | ⭐ **이날 최고 득점 · 로그 최고 득점권** — JS 98은 기존 최상위권(Cirq PN JD 99+ / Lail WA 98 / Dominus JS 98 / Morlet 'Ma Douce'·Peter Michael 'Belle Côte' 각 WineIndep 98)과 어깨를 나란히 한다. ⭐ **아르헨티나 와인으로는 로그 최초의 98점**. Catena Zapata의 **플래그십 말벡**. JS 자체 테이스팅 노트 페이지 존재를 확인했고 여러 소매점 표기가 98로 일치. 나머지 점수는 K&L 한 곳 표기라 † |
+| Zuccardi Serie A Valle de Uco Malbec 2024 | 레드 | 말벡 100% · 우코 밸리(멘도사, 아르헨티나) | — | JS 92 † · N.MacLean 92 · WA 91 † | 로그 두 번째 우코 밸리(첫째는 Mascota Unánime 2022). 🔬 **같은 날 Argentino와 말벡 비교가 된 자리** — Serie A는 JS 페이지 기준 평균가 **약 $13**인 입문 라인이고 Argentino는 플래그십이라, 같은 품종·같은 멘도사로 가격대 양 끝을 붙여 마신 셈. Wine Advocate는 "Serie A 입문 라인에서 돋보이는 말벡"이라 평했지만 **숫자는 미표기**. Decanter 리뷰도 말벡 100%·우코 밸리·미디엄 바디만 적고 점수 없음. ⚠️ 소매점의 **WA 92는 2022 빈티지**, Dan Murphy's의 92는 **2013 빈티지**라 이 빈티지 점수와 섞으면 안 됨 |
 
 ## 2026-12-09
 > 화이트 4 + 레드 2 — 아르헨티나 세미용·슈냉 → 오리건·나파 샤르도네 → 움브리아 샤르도네 → 오리건 피노 누아 → 샤토뇌프 뒤 파프
