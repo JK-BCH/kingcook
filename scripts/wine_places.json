@@ -351,6 +351,19 @@
    ]
   },
   {
+   "id": "pessac_leognan",
+   "name": "페삭-레오냥(그라브)",
+   "country": "프랑스",
+   "lat": 44.73,
+   "lon": -0.6,
+   "keys": [
+    "페삭",
+    "레오냥",
+    "그라브"
+   ],
+   "label": "l"
+  },
+  {
    "id": "sauternes",
    "name": "소테른",
    "country": "프랑스",
