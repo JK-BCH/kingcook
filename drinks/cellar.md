@@ -21,7 +21,7 @@
 | 🍷 레드 | 18 | $462.00 | $1491.00 | 69% |
 | 🎁 미스터리 박스 잔여 | 4 | $66.33※ | $278.67※ | — |
 | **미개봉 합계** | **32** | **$763.33** | **$2378.67** | **68%** |
-| ✅ 이미 마심 (박스 8병 포함) | 14 | — | — | — |
+| ✅ 재고 아님 (시음 10 · 선물 4) | 14 | — | — | — |
 | 총 구매 | 46 | $1015.00 | $3284.00 | 69% |
 
 ※ 박스는 12병 $199 일괄 구매 — 잔여 4병분을 균등 안분한 추정치.
@@ -44,7 +44,7 @@
 
 | 주문일 | 와인 | 수량 | 지역 | 구매가/병 | 정가/병 | 할인 | 비고 |
 |---|---|---|---|---|---|---|---|
-| 2026-12-22 | Mystery Red Blend Spring Mountain District Napa Valley 2013 | 2 | 스프링 마운틴 디스트릭트(나파) | $39.00 | $180.00 | **78%** | 10-17·12-22 두 번 주문한 동일 와인. 13년차 |
+| 2026-12-22 | **Cain Five 2013** (Cain Vineyard & Winery) | 2 | 스프링 마운틴 디스트릭트(나파) | $39.00 | $180.00 | **78%** | 구매 시 'Mystery Red Blend Spring Mountain District' 비공개 상품으로 표기 — **실제 와인 확인(사용자)**. 10-17·12-22 두 번 주문. 보르도 5품종 블렌드(2013: 카베르네 소비뇽 51 / 메를로 22 / 카베르네 프랑 14 / 말벡 8 / 프티 베르도 5 †). ⚠️ **2020 글래스 파이어로 와이너리 소실** — 재건되지 않았고 브랜드·재고만 매각됨. 2013은 화재 이전 빈티지. 13년차. 평론가 점수 미확인 |
 | 2026-12-12 | Bien Nacido Estate Pinot Noir Santa Maria Valley 2022 | 1 | 산타마리아 밸리(캘리포니아) | $23.00 | $75.00 | **69%** |  |
 | 2026-12-11 | Bien Nacido Estate Syrah Santa Maria Valley 2023 | 2 | 산타마리아 밸리(캘리포니아) | $22.00 | $60.00 | **63%** | 같은 날 2건으로 나뉘어 주문 |
 | 2026-12-11 | Smith Devereux Cabernet Sauvignon Single Vineyard Oak Knoll District Napa Valley 2023 | 1 | 오크 놀 디스트릭트(나파) | $22.00 | $85.00 | **74%** | 할인폭 최대급(74%) |
@@ -74,17 +74,19 @@
 
 ---
 
-## ✅ 주문 목록엔 있으나 재고 아님 (이미 마심)
+## ✅ 주문 목록엔 있으나 재고 아님
 
-| 주문일 | 와인 | 수량 | 구매가/병 | 정가/병 | 시음 기록 |
+> 🍷 시음 10병(박스 8 포함) · 🎁 선물 4병
+
+| 주문일 | 와인 | 수량 | 구매가/병 | 정가/병 | 사유 |
 |---|---|---|---|---|---|
-| 2026-11-28 | Convene by Dan Kosta Chardonnay Russian River Valley 2023 | 1 | $24.00 | $48.00 | 2026-12-14 시음 (WS 2026 Top100 #67 · WS 92) |
-| 2026-07-09 | Finca Flichman Malbec 'Dedicado' Microterroir Gravel & Stone Mendoza 2021 | 5 | $19.00 | $60.00 | ⚠️ 6병 중 5병 소진, 로그엔 **1병만 기록**(2026-07-31) — 4병 미기록 |
+| 2026-11-28 | Convene by Dan Kosta Chardonnay Russian River Valley 2023 | 1 | $24.00 | $48.00 | 🍷 **시음** — 2026-12-14 (WS 2026 Top100 #67 · WS 92) |
+| 2026-07-09 | Finca Flichman Malbec 'Dedicado' Microterroir Gravel & Stone Mendoza 2021 | 1 | $19.00 | $60.00 | 🍷 **시음** — 2026-07-31 (로그 347행) |
+| 2026-07-09 | Finca Flichman Malbec 'Dedicado' Microterroir Gravel & Stone Mendoza 2021 | 4 | $19.00 | $60.00 | 🎁 **선물** — 지인에게 증정 (시음 기록 없음이 정상) |
 
 ---
 
 ## 📌 확인 필요
 
-- ⚠️ **Finca Flichman 'Dedicado' 2021** — 6병 중 5병이 소진됐는데 로그엔 **2026-07-31 1병만** 기록돼 있다. 나머지 4병은 시음 기록 없음 → 기억나면 `wine-log.md`에 추가.
 - **Mystery Red Blend Napa Valley NV13** — `NV13`이 빈티지인지 제품 코드인지 불명.
-- **Mystery Red Blend Spring Mountain District 2013** — 생산자 비공개 상품. 로그의 *Spring Mountain Vineyard Elivette 2017*과는 다른 와인.
+- **Cain Five 2013** — 2013 빈티지의 평론가 점수를 아직 못 찾았다(James Suckling 테이스팅 노트 페이지는 존재). 마시기 전 재조사 가치 있음. 로그의 *Spring Mountain Vineyard Elivette 2017*과는 다른 생산자.
