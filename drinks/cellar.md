@@ -49,7 +49,7 @@
 | 2026-12-11 | Bien Nacido Estate Syrah Santa Maria Valley 2023 | 2 | 산타마리아 밸리(캘리포니아) | $22.00 | $60.00 | **63%** | 같은 날 2건으로 나뉘어 주문 |
 | 2026-12-11 | Smith Devereux Cabernet Sauvignon Single Vineyard Oak Knoll District Napa Valley 2023 | 1 | 오크 놀 디스트릭트(나파) | $22.00 | $85.00 | **74%** | 할인폭 최대급(74%) |
 | 2026-12-11 | Breckenridge Cabernet Sauvignon St. Helena Napa Valley 2018 | 1 | 세인트 헬레나(나파) | $24.00 | $80.00 | **70%** | 8년차 |
-| 2026-12-11 | Mystery Red Blend Napa Valley NV13 | 1 | 나파 밸리 | $18.00 | $50.00 | **64%** | NV13 표기 — 빈티지 불명 |
+| 2026-12-11 | **Cain Cuvée NV13** (Cain Vineyard & Winery) | 1 | 나파 밸리(스프링 마운틴 61% · 밸리 플로어 39% †) | $18.00 | $50.00 | **64%** | 구매 시 'Mystery Red Blend Napa Valley NV13' 비공개 상품으로 표기 — **실제 와인 확인(사용자)**. Cain의 **엔트리 티어**이자 멀티빈티지 블렌드: **2012 60% + 2013 40%** †. 메를로 51 / 카베르네 소비뇽 28 / 카베르네 프랑 19 / 프티 베르도 2 †. ⚠️ 과실 기준 **13~14년차** — 엔트리 티어치고 오래돼 **우선 개봉 권장** |
 | 2026-12-10 | Maison Roche de Bellene Mercurey 2021 | 1 | 메르퀴레(부르고뉴 코트 샬로네즈) | $29.00 | $65.00 | **55%** | 로그의 Faiveley Mercurey 2018과 다른 생산자 |
 | 2026-12-10 | Keller Estate Pinot Noir 'La Cruz Vineyard' Petaluma Gap 2022 | 1 | 페탈루마 갭(소노마) | $19.00 | $60.00 | **68%** |  |
 | 2026-12-10 | Crescere Syrah Alexander Valley 2019 | 1 | 알렉산더 밸리(소노마) | $29.00 | $100.00 | **71%** |  |
@@ -88,5 +88,5 @@
 
 ## 📌 확인 필요
 
-- **Mystery Red Blend Napa Valley NV13** — `NV13`이 빈티지인지 제품 코드인지 불명.
+- 🍷 **Cain 3병 보유** — *Cain Five 2013* ×2 + *Cain Cuvée NV13* ×1. Cuvée NV13은 **2013 과실을 40% 포함**하므로 같은 해 과실의 **티어 비교 시음(엔트리 vs 플래그십)**이 가능하다. 와이너리가 2020년 글래스 파이어로 소실돼 재생산되지 않으므로 한자리에서 비교해볼 가치가 있다.
 - **Cain Five 2013** — 2013 빈티지의 평론가 점수를 아직 못 찾았다(James Suckling 테이스팅 노트 페이지는 존재). 마시기 전 재조사 가치 있음. 로그의 *Spring Mountain Vineyard Elivette 2017*과는 다른 생산자.
