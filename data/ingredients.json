@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
     { "name": "고등어", "category": "냉동", "qty": "", "expiry": "", "note": "직접 잡은 것, 토막" },
     { "name": "연어", "category": "냉동", "qty": "", "expiry": "", "note": "코스트코 대용량(박스), 필렛" },
@@ -7,13 +7,12 @@
     { "name": "우동면", "category": "냉동", "qty": "", "expiry": "", "note": "냉동 — 데쳐서 사용" },
     { "name": "돼지 등심끝(컨트리스타일립 보넬리스)", "category": "냉장", "qty": "1.13lb(약 510g)", "expiry": "2026-10-30", "note": "Stop&Shop Country Style Ribs Pork Loin Boneless (세일 $4.15). 솔로미요 알 위스키(안심 대용)용 — 판매기한 당일이라 오늘 조리 or 즉시 냉동" },
     { "name": "차돌박이", "category": "냉동", "qty": "", "expiry": "", "note": "얇게 썰림 — 와인파티용 토마토 라구파스타에 사용 예정" },
-    { "name": "소고기 립아이 슬라이스", "category": "냉동", "qty": "1lb(453g)", "expiry": "2027-09-19", "note": "Beef Ribeye Sliced Curl(肋眼牛肉卷) · Midland Meat Trade NY(브루클린). 샤브샤브·전골·찌개용 얇은 말이 슬라이스. 차돌박이보다 지방이 적게 나와 볶을 때 식용유 1큰술 추가 필요. 살코기 비율이 높아 오래 끓이면 퍽퍽해짐 → 절반은 처음에 볶고 절반은 마지막 2분에 투입" },
+    { "name": "소고기 립아이 슬라이스", "category": "냉동", "qty": "약 250g(추정)", "expiry": "2027-09-19", "note": "Beef Ribeye Sliced Curl(肋眼牛肉卷) · Midland Meat Trade NY(브루클린). 원래 1lb(453g) 중 2026-12-22 고추장찌개에 약 200g 사용 — 잔량은 추정치. 한 번 분량씩 소분 냉동 권장. 샤브샤브·전골·찌개용 얇은 말이 슬라이스. 차돌박이보다 지방이 적게 나와 볶을 때 식용유 1큰술 추가 필요. 살코기 비율이 높아 오래 끓이면 퍽퍽해짐 → 절반은 처음에 볶고 절반은 마지막 2분에 투입" },
     { "name": "베이컨", "category": "냉장", "qty": "", "expiry": "", "note": "주문함 — 파티(8/30) 전 도착 예정, 케이준 관자 파스타용" },
     { "name": "파", "category": "냉장", "qty": "보통", "expiry": "", "note": "⚠️ 소진 진행중 — 2026-11-11 폭찹 파기름에 1.5~2대 사용. 남은 건 계속 파기름·볶음밥·계란말이로 털기" },
     { "name": "김치", "category": "냉장", "qty": "", "expiry": "", "note": "" },
     { "name": "계란", "category": "냉장", "qty": "많음", "expiry": "", "note": "상시 보유 — 현재 넉넉(2026-11-02)" },
     { "name": "양파", "category": "실온", "qty": "많음", "expiry": "", "note": "추가 구매함(2026-09-17)" },
-    { "name": "감자", "category": "실온", "qty": "1개", "expiry": "", "note": "" },
     { "name": "파스타", "category": "실온", "qty": "", "expiry": "", "note": "스파게티·링귀네·엔젤헤어·펜네" },
     { "name": "스팸", "category": "실온", "qty": "", "expiry": "", "note": "통조림" },
     { "name": "밥", "category": "냉동", "qty": "소진", "expiry": "", "note": "냉동밥 소진(2026-11-05). 쌀 재고는 미확인 — 있으면 쿠쿠 밥솥 WHITE로 취사" },
