@@ -1,0 +1,86 @@
+# 🍷 셀러 재고 (미개봉)
+
+> 구매 주문 내역 기준으로 **아직 안 마신 병**만 모은 목록.
+>
+> ⚠️ **대시보드와 무관** — `scripts/build_wine_dashboard.py`는 `drinks/wine-log.md`만 읽으므로
+> 이 파일은 통계·지도·품종 차트에 **반영되지 않는다.** (재고는 마신 기록이 아니므로 의도된 분리)
+>
+> **마시면** → ① 여기서 수량 차감 또는 행 삭제 ② `drinks/wine-log.md`에 기록
+> ③ `python3 scripts/build_wine_dashboard.py` 실행
+
+---
+
+## 📊 요약 (2026-12-22 기준)
+
+| 구분 | 병수 | 구매가 | 정가 | 할인 |
+|---|---|---|---|---|
+| 🥂 화이트·스파클링 | 9 | $227.00 | $593.00 | 62% |
+| 🍷 레드 | 17 | $443.00 | $1431.00 | 69% |
+| 🎁 미스터리 박스 잔여 | 4 | $66.33※ | $278.67※ | — |
+| **미개봉 합계** | **30** | **$736.33** | **$2302.67** | **68%** |
+| ✅ 이미 마심 (박스 8병 포함) | 10 | — | — | — |
+| 총 구매 | 40 | $1015.00 | $3284.00 | 69% |
+
+※ 박스는 12병 $199 일괄 구매 — 잔여 4병분을 균등 안분한 추정치.
+
+---
+
+## 🥂 화이트·스파클링 (9병)
+
+| 주문일 | 와인 | 수량 | 지역 | 구매가/병 | 정가/병 | 할인 | 비고 |
+|---|---|---|---|---|---|---|---|
+| 2026-12-22 | Domaine de Montille Bourgogne Blanc 'Le Clos du Château' 2022 | 1 | 부르고뉴(프랑스) | $36.00 | $80.00 | **55%** | 샤르도네. 몽티유의 엔트리 부르고뉴 블랑 |
+| 2026-12-22 | Thomas Fogarty Chardonnay Santa Cruz Mountains 2023 | 2 | 산타크루즈 마운틴(캘리포니아) | $21.00 | $52.00 | **60%** | 로그 첫 산타크루즈 마운틴 |
+| 2026-12-10 | Seckinger Chardonnay 'Pur' Pfalz 2021 | 1 | 팔츠(독일) | $12.00 | $36.00 | **67%** | 독일 샤르도네 — 로그에 드문 카테고리. 최저가 |
+| 2026-12-10 | Solomon Hills Estate Chardonnay Santa Maria Valley 2021 | 1 | 산타마리아 밸리(캘리포니아) | $15.00 | $45.00 | **67%** | Bien Nacido 자매 포도밭 |
+| 2026-12-10 | Iron Horse Blanc de Blancs 'Ocean Reserve' Green Valley of RRV 2019 | 1 | 그린 밸리 오브 러시안 리버(캘리포니아) | $19.00 | $65.00 | **71%** | 🫧 스파클링. 판매액 일부 해양보호 기부 큐베 |
+| 2026-11-28 | Convene by Dan Kosta Chardonnay Russian River Valley 2023 | 2 | 러시안 리버 밸리(캘리포니아) | $32.00 | $64.00 | **50%** | ⚠️ 3병 구매 중 1병 2026-12-14 마심 → 2병 남음. WS 2026 Top100 #67 |
+| 2026-08-22 | Morlet Family Vineyards Chardonnay 'Ma Douce' Fort Ross-Seaview 2022 | 1 | 포트 로스-시뷰(소노마, 캘리포니아) | $39.00 | $135.00 | **71%** | 로그의 Ma Douce 2021(2026-07-15 시음)과 다른 빈티지 |
+
+## 🍷 레드 (17병)
+
+| 주문일 | 와인 | 수량 | 지역 | 구매가/병 | 정가/병 | 할인 | 비고 |
+|---|---|---|---|---|---|---|---|
+| 2026-12-22 | Mystery Red Blend Spring Mountain District Napa Valley 2013 | 2 | 스프링 마운틴 디스트릭트(나파) | $39.00 | $180.00 | **78%** | 10-17·12-22 두 번 주문한 동일 와인. 13년차 |
+| 2026-12-12 | Bien Nacido Estate Pinot Noir Santa Maria Valley 2022 | 1 | 산타마리아 밸리(캘리포니아) | $23.00 | $75.00 | **69%** |  |
+| 2026-12-11 | Bien Nacido Estate Syrah Santa Maria Valley 2023 | 2 | 산타마리아 밸리(캘리포니아) | $22.00 | $60.00 | **63%** | 같은 날 2건으로 나뉘어 주문 |
+| 2026-12-11 | Smith Devereux Cabernet Sauvignon Single Vineyard Oak Knoll District Napa Valley 2023 | 1 | 오크 놀 디스트릭트(나파) | $22.00 | $85.00 | **74%** | 할인폭 최대급(74%) |
+| 2026-12-11 | Breckenridge Cabernet Sauvignon St. Helena Napa Valley 2018 | 1 | 세인트 헬레나(나파) | $24.00 | $80.00 | **70%** | 8년차 |
+| 2026-12-11 | Mystery Red Blend Napa Valley NV13 | 1 | 나파 밸리 | $18.00 | $50.00 | **64%** | NV13 표기 — 빈티지 불명 |
+| 2026-12-10 | Maison Roche de Bellene Mercurey 2021 | 1 | 메르퀴레(부르고뉴 코트 샬로네즈) | $29.00 | $65.00 | **55%** | 로그의 Faiveley Mercurey 2018과 다른 생산자 |
+| 2026-12-10 | Keller Estate Pinot Noir 'La Cruz Vineyard' Petaluma Gap 2022 | 1 | 페탈루마 갭(소노마) | $19.00 | $60.00 | **68%** |  |
+| 2026-12-10 | Crescere Syrah Alexander Valley 2019 | 1 | 알렉산더 밸리(소노마) | $29.00 | $100.00 | **71%** |  |
+| 2026-12-09 | Domaine Lumineux Pinot Noir Cuvée Dundee Hills 2022 | 2 | 던디 힐스(오리건 윌라메트) | $15.00 | $48.00 | **69%** | 같은 날 2건으로 나뉘어 주문 |
+| 2026-11-28 | Gary Farrell Pinot Noir 'Terra de Promissio Vineyard' Petaluma Gap 2023 | 1 | 페탈루마 갭(소노마) | $29.00 | $85.00 | **66%** | 로그에 Gary Farrell 2병(2021·2022) 기록 — 세 번째 |
+| 2026-11-28 | Tenuta L'Impostino 'Rosso Impostino' Montecucco Riserva 2018 | 1 | 몬테쿠코(토스카나, 이탈리아) | $15.00 | $30.00 | **50%** | 산지오베제 주도 추정. 할인폭 최소(50%) |
+| 2026-10-27 | Domaines Lupier 'La Dama' Garnacha Navarra 2015 (Magnum 1.5L) | 1 | 나바라(스페인) | $44.00 | $110.00 | **60%** | 🍾 매그넘 1.5L — 재고 중 유일. 11년차 |
+| 2026-07-21 | The Vice Cabernet Sauvignon 'Maverick' Oakville Napa Valley 2021 | 1 | 오크빌(나파) | $39.00 | $115.00 | **66%** |  |
+
+## 🎁 미스터리 박스 잔여 (4병)
+
+> 2026-10-30 주문 · 12병 $199 (정가 $836) · **개봉 8 / 미개봉 4**
+> 상세 구성·개봉 순서는 **`drinks/mystery-box-2026-11.md`** 에서 관리한다.
+
+| 와인 | 지역 | 품종 |
+|---|---|---|
+| Blackbird Paramour 2017 | 나파 밸리 | 카베르네 프랑 56 / 카베르네 소비뇽 41 / 메를로 3 |
+| Meteor 'Perseid' Cabernet Sauvignon 2020 | 쿰스빌(나파) | 카베르네 소비뇽 100% |
+| Skinner 'Native Red' El Dorado 2020 | 엘도라도(캘리포니아) | — |
+| Rose & Arrow Pinot Noir Red Label 2024 | 오리건 | — |
+
+---
+
+## ✅ 주문 목록엔 있으나 재고 아님 (이미 마심)
+
+| 주문일 | 와인 | 수량 | 구매가/병 | 정가/병 | 시음 기록 |
+|---|---|---|---|---|---|
+| 2026-11-28 | Convene by Dan Kosta Chardonnay Russian River Valley 2023 | 1 | $32.00 | $64.00 | 2026-12-14 시음 (WS 2026 Top100 #67 · WS 92) |
+| 2026-07-09 | Finca Flichman Malbec 'Dedicado' Microterroir Gravel & Stone Mendoza 2021 | 1 | $114.00 | $360.00 | 2026-07-31 시음 (로그 347행) |
+
+---
+
+## 📌 확인 필요
+
+- **Finca Flichman 'Dedicado' 2021** — 1병에 구매가 **$114 / 정가 $360**으로 적혀 있는데, 이 와인의 통상 소매가를 크게 웃돈다. 묶음 상품이거나 입력 오류일 가능성 → 주문 내역 재확인 필요.
+- **Mystery Red Blend Napa Valley NV13** — `NV13`이 빈티지인지 제품 코드인지 불명.
+- **Mystery Red Blend Spring Mountain District 2013** — 생산자 비공개 상품. 로그의 *Spring Mountain Vineyard Elivette 2017*과는 다른 와인.
