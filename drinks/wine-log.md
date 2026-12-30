@@ -3,12 +3,18 @@
 다 마신 와인을 남겨두는 **개인 기록**. 요리용 와인·인벤토리와는 **별개**.
 (요리에 쓰는 와인은 `data/ingredients.json` → "와인" 항목.)
 
-> 최신이 위로. 시음 자리(날짜)별로 묶음. 총 **206종**(날짜 확인 201 + 미분류 5) · **2025-12-18 ~ 2026-12-25**.
+> 최신이 위로. 시음 자리(날짜)별로 묶음. 총 **207종**(날짜 확인 202 + 미분류 5) · **2025-12-18 ~ 2026-12-29**.
 > 정리 가정: ① 인스타 태그 `#YYMMDD` → 날짜 (단 `#250528`은 년도 오기 → **2026**-05-28) ② "GRIFIO"→Pinot **Grigio** ③ 2025-12-18 'Elivette 2017' 중복 1개로 합침 ④ 종류·품종·지역은 라벨 기준 추정.
 
 > **평점(2026-07-17 웹 조사)**: 사이트 직접열람이 막혀(403) **웹검색 스니펫 기반**이라 오차 가능. **Vivino**=커뮤니티 별점/5 (대개 빈티지 통합). **평론가**=해당 빈티지 100점 — JS=James Suckling, WS=Wine Spectator, WA=Wine Advocate(Parker), DEC=Decanter, VIN=Vinous, JD=Jeb Dunnuck, WE=Wine Enthusiast, WineIndep=The Wine Independent, N.MacLean=Natalie MacLean, IWC=International Wine Challenge, 종합=wine-searcher 평균. **`†`=단일출처·재확인 권장**, **`—`=못 찾음/미조사**.
 
 ---
+
+## 2026-12-29
+
+| 와인 | 종류 | 품종·지역 | Vivino | 평론가 점수(출처) | 메모 |
+|---|---|---|---|---|---|
+| La Réserve de l'Enclave Côtes du Rhône Villages 2023 | 레드 | 론 블렌드(구성 미확인) · 코트 뒤 론 빌라주(남부 론, 프랑스) | — | — (2023 점수 못 찾음) | ⭐ **로그 첫 코트 뒤 론 빌라주** — 기존 남부 론은 샤토뇌프 뒤 파프 ×2(11-26, 12-09) · 지공다스 · 방투뿐이었다. 생산자는 **Vignerons de l'Enclave**(= Les Vignerons de l'Enclave des Papes), **발레아스**의 협동조합 — '앙클라브 데 파프'는 보클뤼즈가 드롬 안에 박혀 있는 월경지(enclave)다. ⚠️ 라벨 AOC가 코뮌명 없는 'Côtes du Rhône Villages'라 **산지를 발레아스로 특정하지 않았다**(포도가 빌라주 구역 전역에서 올 수 있음). James Suckling에 2021·2022 노트는 있으나 페이월이라 점수 확인 불가, 2023은 아예 못 찾음 |
 
 ## 2026-12-25 — 크리스마스 홈파티 🎄
 
